@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Localize Time Reloaded
  * Description: Display an event time in its original timezone and the visitor's local time.
- * Version: 1.1.0
- * Author: First One Media
+ * Version: 1.1.1
+ * Author: The Tim Doyle
  * Plugin URI: https://github.com/firstonemedia/localize-time-reloaded
  * Requires at least: 6.5
  * Requires PHP: 8.1
@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
 
 /** Load a small dependency-free script, including on dynamically rendered pages. */
 function ltr_enqueue_script(): void {
-	wp_enqueue_script( 'localize-time-reloaded', plugins_url( 'assets/localize-time.js', __FILE__ ), array(), '1.1.0', array( 'in_footer' => true, 'strategy' => 'defer' ) );
+	wp_enqueue_script( 'localize-time-reloaded', plugins_url( 'assets/localize-time.js', __FILE__ ), array(), '1.1.1', array( 'in_footer' => true, 'strategy' => 'defer' ) );
 }
 add_action( 'wp_enqueue_scripts', 'ltr_enqueue_script' );
 

@@ -1,6 +1,6 @@
 # Localize Time Reloaded
 
-A GPLv2 successor to JB Christy's Localize Time. See `readme.txt` for shortcode usage and distribution documentation.
+A GPLv2 successor to JB Christy's Localize Time, maintained by The Tim Doyle. See `readme.txt` for shortcode usage and distribution documentation.
 
 ## Development
 

@@ -2,7 +2,7 @@
 Tags: timezone, local time, shortcode, events, accessibility
 Requires at least: 6.5
 Requires PHP: 8.1
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPL-2.0-only
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -39,6 +39,9 @@ Use absolute dates, preferably YYYY-MM-DD HH:MM, rather than relative expression
 
 == Changelog ==
 
+= 1.1.1 =
+* Updated maintainer attribution to The Tim Doyle.
+
 = 1.1.0 =
 * Added a Gutenberg block, Elementor widget and visual shortcode generator.
 * Added optional ranges, 12/24-hour local clock preferences and live countdowns.
@@ -48,4 +51,4 @@ Use absolute dates, preferably YYYY-MM-DD HH:MM, rather than relative expression
 
 == Credits ==
 
-Based on Localize Time by JB Christy, Copyright 2014 JB Christy (https://github.com/JBChristy/localize-time). Modified and rewritten in 2026. Both the original and this successor are licensed under GPL version 2. See LICENSE.txt.
+Maintained by The Tim Doyle. Based on Localize Time by JB Christy, Copyright 2014 JB Christy (https://github.com/JBChristy/localize-time). Modified and rewritten in 2026. Both the original and this successor are licensed under GPL version 2. See LICENSE.txt.
