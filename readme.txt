@@ -1,8 +1,10 @@
 === Localize Time Reloaded ===
+Contributors: cybertrash
 Tags: timezone, local time, shortcode, events, accessibility
 Requires at least: 6.5
+Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPL-2.0-only
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -37,7 +39,28 @@ For a visual editor, add the Localize Time Gutenberg block or the Localize Time 
 
 Use absolute dates, preferably YYYY-MM-DD HH:MM, rather than relative expressions on cached pages. Ambiguous daylight-saving times should include an explicit UTC offset.
 
+== Frequently Asked Questions ==
+
+= Does the plugin require Elementor? =
+
+No. Use the shortcode, Gutenberg block, or shortcode generator without Elementor.
+
+= Does the plugin use cookies or external services? =
+
+No. The visitor's browser formats the supplied timestamp locally. No visitor data is transmitted by the plugin.
+
+= What happens when JavaScript is disabled? =
+
+The original event date and time remain visible. The local conversion and countdown require JavaScript.
+
+= Where can I report a problem? =
+
+Report issues at https://github.com/firstonemedia/localize-time-reloaded/issues or use the WordPress.org support forum.
+
 == Changelog ==
+
+= 1.1.2 =
+* Added WordPress.org contributor and tested-version metadata and FAQ.
 
 = 1.1.1 =
 * Updated maintainer attribution to The Tim Doyle.

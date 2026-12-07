@@ -31,7 +31,7 @@ function ltr_register_block(): void {
 	foreach ( $fields as $key => $field ) {
 		$attributes[$key] = array( 'type' => 'string', 'default' => $field['default'] );
 	}
-	wp_register_script( 'ltr-block', plugins_url( '../assets/block.js', __FILE__ ), array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-i18n' ), '1.1.1', true );
+	wp_register_script( 'ltr-block', plugins_url( '../assets/block.js', __FILE__ ), array( 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-i18n' ), '1.1.2', true );
 	wp_add_inline_script( 'ltr-block', 'window.ltrFields = ' . wp_json_encode( $fields, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT ) . ';', 'before' );
 	register_block_type( 'localize-time-reloaded/local-time', array(
 		'api_version' => 3,
@@ -55,7 +55,7 @@ add_action( 'admin_menu', 'ltr_generator_menu' );
 
 function ltr_generator_assets( string $hook ): void {
 	if ( 'tools_page_localize-time-reloaded' === $hook ) {
-		wp_enqueue_script( 'ltr-generator', plugins_url( '../assets/generator.js', __FILE__ ), array(), '1.1.1', true );
+		wp_enqueue_script( 'ltr-generator', plugins_url( '../assets/generator.js', __FILE__ ), array(), '1.1.2', true );
 	}
 }
 add_action( 'admin_enqueue_scripts', 'ltr_generator_assets' );
