@@ -2,7 +2,7 @@
 Tags: timezone, local time, shortcode, events, accessibility
 Requires at least: 6.5
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPL-2.0-only
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -27,10 +27,21 @@ Attributes:
 * before_local and after_local: Text around the localized value; defaults to parentheses. Plain text only.
 * local_format: legacy (default), short, medium, long or full. Browser language controls localized formatting.
 * show_same: yes to show both times even when the offsets match; defaults to no.
+* end: Optional full end date and time in the source timezone, for date ranges.
+* hour_cycle: auto (default), 12, or 24 for the visitor-local clock. Use fmt to control the original clock.
+* countdown: yes to display a live countdown to the start, or no (default).
+
+`[localize_time tz="Africa/Johannesburg" end="2027-04-01 14:00" hour_cycle="24" countdown="yes"]2027-04-01 12:00[/localize_time]`
+
+For a visual editor, add the Localize Time Gutenberg block or the Localize Time Elementor widget. Alternatively, visit Tools > Localize Time to generate a shortcode. Elementor is optional and not required to use the plugin.
 
 Use absolute dates, preferably YYYY-MM-DD HH:MM, rather than relative expressions on cached pages. Ambiguous daylight-saving times should include an explicit UTC offset.
 
 == Changelog ==
+
+= 1.1.0 =
+* Added a Gutenberg block, Elementor widget and visual shortcode generator.
+* Added optional ranges, 12/24-hour local clock preferences and live countdowns.
 
 = 1.0.0 =
 * Initial independent release. Modern timezone APIs, safe output, dependency-free JavaScript, semantic markup, formatting options and dynamic content support.

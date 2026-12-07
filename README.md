@@ -4,7 +4,7 @@ A GPLv2 successor to JB Christy's Localize Time. See `readme.txt` for shortcode 
 
 ## Development
 
-The PHP entry point registers the shortcode and renders the original time with an absolute timestamp. `assets/localize-time.js` converts the timestamp in the browser, so cached HTML can serve visitors in every timezone. No dependencies or build process are required.
+The PHP entry point registers the shortcode and renders the original time with an absolute timestamp. `assets/localize-time.js` converts the timestamp in the browser, so cached HTML can serve visitors in every timezone. The Gutenberg block, optional Elementor widget and shortcode generator share the same settings and PHP rendering engine. No dependencies or build process are required.
 
 ## Testing
 
